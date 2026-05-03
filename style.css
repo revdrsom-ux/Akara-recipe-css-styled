@@ -1,0 +1,106 @@
+/* style.css - AKARA RECIPE 2 page */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    line-height: 1.7;
+    background-color: #f9f5eb;
+    color: #333;
+    max-width: 2200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+header h1 {
+    font-size: 2.8rem;
+    margin-bottom: 10px;
+}
+
+header img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 16px;
+    margin: 20px 0;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+}
+
+.image-caption {
+    font-style: italic;
+    margin-top: 10px;
+    opacity: 0.95;
+    text-orientation: 2.5rem;
+}
+
+/* sections */
+section {
+    background-color: white;
+    padding: 30px;
+    margin-bottom: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease;
+}
+
+section:hover {
+    transform: translateY(-5px);
+}
+
+h2 {
+    color: hsl(147, 65%, 51%);
+    margin-bottom: 20px;
+    border-bottom: 3px solid #ffeb3b;
+    padding-bottom: 10px;
+}
+
+/* Lists */
+ol, ul {
+    margin-left: 20px;
+}
+
+li {
+    margin-bottom: 12px;
+    padding-left: 8px;
+}
+
+li:hover {
+    color: #d32f2f;
+}
+
+/* Mark Tag */
+mark {
+    background-color: #ffeb3b;
+    padding: 4px 8px;
+    border-radius: 4px;
+}
+
+/* foster */
+footer {
+    text-align: center;
+    margin-top: 50px;
+    padding: 20px;
+    color: #6d16cf;
+    font-size: 0.95rem;
+}
+
+/* Responsive layout using flexbox & Grid */
+main {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+#ingredients, #instructions {
+    grid-column: span 1;
+}
+
+strong {
+    color: #d32f2f
+}
+
+.anticipation {
+    font-family: fantasy;
+    font-style: inherit;
+}
